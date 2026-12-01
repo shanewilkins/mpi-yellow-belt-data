@@ -9,7 +9,7 @@ requires-python = ">=3.15,<3.16"
 dependencies = ["pyyaml>=6,<7", "pydantic>=2.14,<3"]
 
 [project.optional-dependencies]
-learner = ["lss4py==0.2.0", "marimo[recommended]>=0.25,<1", "polars>=1.43.2", "flo-lang==0.5.0", "numpy>=2,<3", "scipy>=1.17,<2", "matplotlib>=3,<4"]
+learner = ["lss4py==0.2.2", "marimo[recommended]>=0.25,<1", "polars>=1.43.2", "flo-lang==0.5.0", "numpy>=2,<3", "scipy>=1.17,<2", "matplotlib>=3,<4"]
 validation = ["pandera[polars]>=0.35,<0.37", "polars>=1.43.2"]
 generation = ["pandera[polars]>=0.35,<0.37", "polars>=1.43.2"]
 

@@ -1,0 +1,4 @@
+referral_id,order_date,record_available_date,source_site,source_type,specialty,priority,inherited
+RV2-0084573,2025-11-03,2025-11-03,AP17,affiliated_primary_care,neurology,routine,0
+RV2-0085607,2025-11-05,2025-11-05,AP17,affiliated_primary_care,neurology,routine,0
+RV2-0101211,2025-12-29,2025-12-29,AP17,affiliated_primary_care,neurology,routine,0

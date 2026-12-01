@@ -28,6 +28,7 @@ uv run --locked --extra learner --no-dev marimo edit work/riverside/initial/inve
 Edit your personal copy under `work/` and save it in marimo.
 Close and reopen the same file to continue.
 Keep supplied evidence unchanged; place transformed tables and outputs beside your personal investigation.
+The [Riverside intake packet](docs/riverside/intake_packet/README.md) supplies the scope brief, stakeholder accounts, pilot inputs, and observation CSVs for the later intake investigation. Open it from the course checkout alongside your prepared archive.
 An absent recorded event does not prove that an activity never happened.
 The initial, investigation, and follow-up extracts are cumulative populations, not independent batches to concatenate.
 

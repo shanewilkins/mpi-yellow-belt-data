@@ -1,6 +1,7 @@
 # Riverside specialist referrals
 
 Start with [the rewritten scenario](scenario.md), [v2 data dictionary](data_dictionary.md), and [provenance](provenance.md).
+For the intake investigation, use the [student evidence packet](intake_packet/README.md) alongside the dated initial archive. The packet contains selected initial records and separately labeled teaching observations.
 The [specification](specification_v2.md) implements the [design decisions and cast](design_v2.md), including workload assumptions, mechanisms, and evidence limits.
 The [Yellow Belt coverage review](coverage_review.md) records a full baseline comparison with the learning map and identifies the additional teaching evidence needed.
 The proposed Yellow Belt workflow contract in the book repository connects the belt promise, A3 artifacts, and FLO/lss4py support requests.

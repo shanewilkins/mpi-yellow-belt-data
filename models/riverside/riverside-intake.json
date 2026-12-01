@@ -1,0 +1,140 @@
+{
+  "process": {
+    "id": "riverside_ap17_neurology_intake",
+    "name": "Riverside AP17 neurology intake",
+    "version": "1.0",
+    "resources": [
+      {
+        "id": "ap17",
+        "name": "AP17 referring practice",
+        "kind": "person"
+      },
+      {
+        "id": "central_intake",
+        "name": "Central intake",
+        "kind": "person"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "referral_order",
+      "name": "Referral ordered",
+      "description": "Start at the AP17 order date in the referral record.",
+      "lane": "ap17",
+      "kind": "start"
+    },
+    {
+      "id": "receive_order",
+      "name": "Receive referral",
+      "lane": "central_intake",
+      "performed_by": [
+        "central_intake"
+      ],
+      "kind": "task"
+    },
+    {
+      "id": "review_packet",
+      "name": "Check fields and attachments",
+      "lane": "central_intake",
+      "performed_by": [
+        "central_intake"
+      ],
+      "kind": "task"
+    },
+    {
+      "id": "packet_complete",
+      "name": "Packet complete?",
+      "lane": "central_intake",
+      "kind": "decision"
+    },
+    {
+      "id": "request_documents",
+      "name": "Request missing documents",
+      "lane": "central_intake",
+      "performed_by": [
+        "central_intake"
+      ],
+      "kind": "task"
+    },
+    {
+      "id": "supply_documents",
+      "name": "AP17 sends documents (expected)",
+      "description": "Confirm AP17 acceptance and assignment.",
+      "lane": "ap17",
+      "performed_by": [
+        "ap17"
+      ],
+      "kind": "task"
+    },
+    {
+      "id": "administrative_completion",
+      "name": "Record administrative completion",
+      "lane": "central_intake",
+      "performed_by": [
+        "central_intake"
+      ],
+      "kind": "task"
+    },
+    {
+      "id": "intake_scope_end",
+      "name": "Intake scope ends",
+      "lane": "central_intake",
+      "kind": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "referral_order",
+      "target": "receive_order",
+      "handoff": {
+        "type": "information"
+      }
+    },
+    {
+      "source": "receive_order",
+      "target": "review_packet"
+    },
+    {
+      "source": "review_packet",
+      "target": "packet_complete"
+    },
+    {
+      "source": "packet_complete",
+      "target": "administrative_completion",
+      "outcome": "yes"
+    },
+    {
+      "source": "packet_complete",
+      "target": "request_documents",
+      "outcome": "no"
+    },
+    {
+      "source": "request_documents",
+      "target": "supply_documents",
+      "handoff": {
+        "type": "information"
+      }
+    },
+    {
+      "source": "supply_documents",
+      "target": "review_packet",
+      "label": "Return to review",
+      "rework": {}
+    },
+    {
+      "source": "administrative_completion",
+      "target": "intake_scope_end"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "central_intake",
+      "name": "Central intake"
+    },
+    {
+      "id": "ap17",
+      "name": "AP17 referring practice"
+    }
+  ]
+}

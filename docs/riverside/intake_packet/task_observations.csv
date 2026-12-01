@@ -1,0 +1,8 @@
+observation_id,packet_id,step_id,actor,start_local,end_local,value_add_under_convention
+TM-01,OBS-01,packet_check,central_intake,2026-01-12 09:10,2026-01-12 09:16,1
+TM-02,OBS-01,completion_verify,central_intake,2026-01-12 09:27,2026-01-12 09:30,0
+TM-03,OBS-03,packet_check,central_intake,2026-01-12 09:08,2026-01-12 09:12,0
+TM-04,OBS-03,request_documents,central_intake,2026-01-12 09:12,2026-01-12 09:14,0
+TM-05,OBS-03,supply_documents,referring_practice,2026-01-12 09:50,2026-01-12 09:58,0
+TM-06,OBS-03,packet_check,central_intake,2026-01-12 10:15,2026-01-12 10:21,1
+TM-07,OBS-03,completion_verify,central_intake,2026-01-12 10:27,2026-01-12 10:30,0
