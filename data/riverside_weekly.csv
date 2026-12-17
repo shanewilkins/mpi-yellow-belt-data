@@ -1,0 +1,12 @@
+Riverside weekly export (synthetic sample for teaching; not real Riverside data)
+Exported by: sample generator
+Rows are unsorted on purpose
+admitted_at,unit,wait_minutes
+03/04/2026,Cardiology,42
+02/25/2026,Neurology,18
+03/02/2026,Cardiology,35
+02/27/2026,Orthopedics,51
+03/06/2026,Neurology,22
+02/26/2026,Cardiology,29
+03/03/2026,Orthopedics,47
+03/05/2026,Neurology,16

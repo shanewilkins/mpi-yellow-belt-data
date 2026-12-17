@@ -1,8 +1,8 @@
 # Yellow Belt course materials
 
 This repository owns Riverside's simulation, evidence definitions, documentation, investigation starters, and FLO model.
-The book consumes a separately built, hash-pinned package; students use a tagged Git checkout and its committed lockfile.
-This is the `v0.1.0a1` preview release.
+The book and the student checkout use the same course revision.
+The `book-2026-12-17` snapshot includes the weekly CSV and uses the existing preview archives.
 It supports the verified Riverside workflow; it is not a claim that the entire Yellow Belt curriculum is ready for teaching.
 
 ## Student workspace
@@ -10,7 +10,7 @@ It supports the verified Riverside workflow; it is not a claim that the entire Y
 Clone the preview tag and prepare its locked environment:
 
 ```console
-git clone --branch v0.1.0a1 https://github.com/shanewilkins/mpi-yellow-belt-data.git
+git clone --branch book-2026-12-17 https://github.com/shanewilkins/mpi-yellow-belt-data.git
 cd mpi-yellow-belt-data
 uv sync --locked --extra learner --no-dev
 ```
@@ -59,3 +59,10 @@ The optional validation capability adds Pandera/Polars table acceptance; generat
 Small v1 evidence is packaged; bulk v2 data and stage ZIPs remain outside ordinary Git source and the wheel.
 The adopted v2 manifest is unchanged; regenerated provenance is distinct from that adopted identity.
 See [contract scope](docs/contracts.md) and the [Riverside dictionary](docs/riverside/data_dictionary.md).
+
+## Weekly export example
+
+Run the weekly cleanup example from the root of this checkout.
+The synthetic input is `data/riverside_weekly.csv`.
+The example writes `data/riverside_cleaned.csv` beside it.
+You can run it before preparing the Riverside investigation archives.

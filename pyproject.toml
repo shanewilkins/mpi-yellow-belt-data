@@ -24,6 +24,7 @@ build-backend = "hatchling.build"
 packages = ["src/mpi_yellow_belt_data"]
 
 [tool.hatch.build.targets.wheel.force-include]
+"data/riverside_weekly.csv" = "mpi_yellow_belt_data/_data/riverside_weekly.csv"
 "data/riverside/1.0.0" = "mpi_yellow_belt_data/_data/riverside/1.0.0"
 "notebooks" = "mpi_yellow_belt_data/_notebooks"
 "models" = "mpi_yellow_belt_data/_models"
