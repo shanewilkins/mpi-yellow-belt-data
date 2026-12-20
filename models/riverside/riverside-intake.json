@@ -2,7 +2,7 @@
   "process": {
     "id": "riverside_ap17_neurology_intake",
     "name": "Riverside AP17 neurology intake",
-    "version": "1.0",
+    "version": "1.1",
     "resources": [
       {
         "id": "ap17",
@@ -35,7 +35,8 @@
     },
     {
       "id": "review_packet",
-      "name": "Check fields and attachments",
+      "name": "Check packet",
+      "description": "Check required fields and attachments.",
       "lane": "central_intake",
       "performed_by": [
         "central_intake"
@@ -50,7 +51,8 @@
     },
     {
       "id": "request_documents",
-      "name": "Request missing documents",
+      "name": "Request documents",
+      "description": "Request missing documents.",
       "lane": "central_intake",
       "performed_by": [
         "central_intake"
@@ -59,8 +61,8 @@
     },
     {
       "id": "supply_documents",
-      "name": "AP17 sends documents (expected)",
-      "description": "Confirm AP17 acceptance and assignment.",
+      "name": "Send docs (expected)",
+      "description": "AP17 sends the requested documents. Confirm AP17 acceptance and assignment.",
       "lane": "ap17",
       "performed_by": [
         "ap17"
@@ -69,7 +71,8 @@
     },
     {
       "id": "administrative_completion",
-      "name": "Record administrative completion",
+      "name": "Record completion",
+      "description": "Record administrative completion.",
       "lane": "central_intake",
       "performed_by": [
         "central_intake"

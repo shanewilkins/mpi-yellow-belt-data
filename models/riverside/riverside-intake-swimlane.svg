@@ -1,0 +1,88 @@
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 337 654" data-flo-artifact-kind="svg" data-flo-backend="svg" data-flo-diagram="swimlane" data-flo-layout-engine="elk" role="img" aria-labelledby="flo-svg-title flo-svg-description">
+<defs>
+<marker id="flo-swimlane-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#475569" />
+</marker>
+<marker id="flo-swimlane-rework-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 z" fill="#8B0000" />
+</marker>
+</defs>
+<title id="flo-svg-title">Riverside AP17 neurology intake — swimlane</title>
+<desc id="flo-svg-description">swimlane diagram for Riverside AP17 neurology intake. Read node and transition labels for process details.</desc>
+<rect width="100%" height="100%" fill="#FFFFFF" />
+<g transform="translate(24.0,24.0)">
+<g data-lane-id="ap17">
+<rect x="12.0" y="27.0" width="254.0" height="63.0" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="20.0" y="21.0" font-family="Helvetica" font-size="9" font-weight="700" fill="#334155">Ap17</text>
+</g>
+<g data-lane-id="central_intake">
+<rect x="12.0" y="140.0" width="254.0" height="319.0" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="20.0" y="134.0" font-family="Helvetica" font-size="9" font-weight="700" fill="#334155">Central Intake</text>
+</g>
+<g data-edge-source="administrative_completion" data-edge-target="intake_scope_end" data-edge-kind="direct">
+<polyline points="76.5,388.0 76.5,408.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flo-swimlane-arrow)" />
+</g>
+<g data-edge-source="packet_complete" data-edge-target="administrative_completion" data-edge-kind="direct">
+<polyline points="76.5,309.0 76.5,349.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flo-swimlane-arrow)" />
+<text x="74.5" y="324.0" text-anchor="middle" font-family="Helvetica" font-size="8.25" fill="#475569">yes</text>
+</g>
+<g data-edge-source="packet_complete" data-edge-target="request_documents" data-edge-kind="direct">
+<polyline points="111.5,309.0 111.5,319.0 201.5,319.0 201.5,349.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flo-swimlane-arrow)" />
+<text x="204.5" y="324.0" text-anchor="middle" font-family="Helvetica" font-size="8.25" fill="#475569">no</text>
+</g>
+<g data-edge-source="receive_order" data-edge-target="review_packet" data-edge-kind="direct">
+<polyline points="76.5,191.0 76.5,211.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flo-swimlane-arrow)" />
+</g>
+<g data-edge-source="referral_order" data-edge-target="receive_order" data-edge-kind="direct">
+<polyline points="76.5,78.0 76.5,152.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flo-swimlane-arrow)" />
+</g>
+<g data-edge-source="request_documents" data-edge-target="supply_documents" data-edge-kind="direct">
+<polyline points="201.5,388.0 201.5,474.0 276.0,474.0 276.0,12.0 201.5,12.0 201.5,39.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flo-swimlane-arrow)" />
+</g>
+<g data-edge-source="review_packet" data-edge-target="packet_complete" data-edge-kind="direct">
+<polyline points="94.0,250.0 94.0,270.0" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flo-swimlane-arrow)" />
+</g>
+<g data-edge-source="supply_documents" data-edge-target="review_packet" data-edge-kind="rework">
+<polyline points="201.5,78.0 201.5,125.0 139.0,125.0 139.0,201.0 111.5,201.0 111.5,211.0" fill="none" stroke="#8B0000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flo-swimlane-rework-arrow)" stroke-dasharray="7 5" />
+<text x="199.5" y="110.0" text-anchor="middle" font-family="Helvetica" font-size="8.25" fill="#8B0000">Return to review</text>
+</g>
+<g data-node-id="referral_order" data-node-kind="start">
+<rect x="24.0" y="39.0" width="105.0" height="39.0" rx="19.5" fill="#FFFFFF" stroke="#000000" stroke-width="1.5" />
+<text x="76.5" y="63.5" text-anchor="middle" font-family="Helvetica" font-size="9" font-weight="600" fill="#0f172a">Referral ordered</text>
+</g>
+<g data-node-id="receive_order" data-node-kind="task">
+<rect x="24.0" y="152.0" width="105.0" height="39.0" rx="6.0" fill="#FFFFFF" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="76.5" y="176.5" text-anchor="middle" font-family="Helvetica" font-size="9" font-weight="600" fill="#0f172a">Receive referral</text>
+</g>
+<g data-node-id="review_packet" data-node-kind="task">
+<rect x="41.5" y="211.0" width="105.0" height="39.0" rx="6.0" fill="#FFFFFF" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="94.0" y="235.5" text-anchor="middle" font-family="Helvetica" font-size="9" font-weight="600" fill="#0f172a">Check packet</text>
+</g>
+<g data-node-id="packet_complete" data-node-kind="decision">
+<polygon points="94.0,270.0 146.5,289.5 94.0,309.0 41.5,289.5" fill="#FFFFFF" stroke="#000000" stroke-width="1.5" />
+<text x="94.0" y="294.5" text-anchor="middle" font-family="Helvetica" font-size="9" font-weight="600" fill="#0f172a">Packet complete?</text>
+</g>
+<g data-node-id="request_documents" data-node-kind="task">
+<rect x="149.0" y="349.0" width="105.0" height="39.0" rx="6.0" fill="#FFFFFF" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="201.5" y="373.5" text-anchor="middle" font-family="Helvetica" font-size="9" font-weight="600" fill="#0f172a">Request documents</text>
+</g>
+<g data-node-id="supply_documents" data-node-kind="task">
+<rect x="149.0" y="39.0" width="105.0" height="39.0" rx="6.0" fill="#FFFFFF" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="201.5" y="63.5" text-anchor="middle" font-family="Helvetica" font-size="9" font-weight="600" fill="#0f172a">Send docs (expected)</text>
+</g>
+<g data-node-id="administrative_completion" data-node-kind="task">
+<rect x="24.0" y="349.0" width="105.0" height="39.0" rx="6.0" fill="#FFFFFF" stroke="#cbd5e1" stroke-width="1.5" />
+<text x="76.5" y="373.5" text-anchor="middle" font-family="Helvetica" font-size="9" font-weight="600" fill="#0f172a">Record completion</text>
+</g>
+<g data-node-id="intake_scope_end" data-node-kind="end">
+<rect x="24.0" y="408.0" width="105.0" height="39.0" rx="19.5" fill="#FFFFFF" stroke="#000000" stroke-width="1.5" />
+<text x="76.5" y="432.5" text-anchor="middle" font-family="Helvetica" font-size="9" font-weight="600" fill="#0f172a">Intake scope ends</text>
+</g>
+</g>
+<text data-process-evidence="true" x="24" y="552" font-family="Helvetica" font-size="9" fill="#0f172a">Handoff referral_order → receive_order:</text>
+<text data-process-evidence="true" x="24" y="568" font-family="Helvetica" font-size="9" fill="#0f172a">information</text>
+<text data-process-evidence="true" x="24" y="584" font-family="Helvetica" font-size="9" fill="#0f172a">Handoff request_documents →</text>
+<text data-process-evidence="true" x="24" y="600" font-family="Helvetica" font-size="9" fill="#0f172a">supply_documents: information</text>
+<text data-process-evidence="true" x="24" y="616" font-family="Helvetica" font-size="9" fill="#0f172a">Rework supply_documents → review_packet:</text>
+<text data-process-evidence="true" x="24" y="632" font-family="Helvetica" font-size="9" fill="#0f172a">unspecified</text>
+</svg>

@@ -36,8 +36,11 @@ authorization, and scheduling fall beyond this model's administrative boundary.
 
 In the course environment, with Node.js on `PATH`, run these commands from
 `models/riverside`. The supplied [SPPM SVG](riverside-intake.svg) is sized to
-7.5 × 10 inches for a portrait US Letter page with half-inch margins. Print at
-100% and use this page title as the figure caption.
+7.5 × 10 inches for a portrait US Letter page with half-inch margins. The
+[swimlane SVG](riverside-intake-swimlane.svg) uses the same page size.
+Print at 100% and use this page title as the figure caption. Revision 1.1
+shortens display labels while retaining step IDs, roles, routing, and
+the measurement boundary.
 
 ```sh
 flo validate riverside-intake.flo
@@ -45,6 +48,9 @@ flo render riverside-intake.flo --diagram sppm --theme print --orientation tb \
   --no-header --no-footer --layout-width 7.5in --layout-height 10in \
   --layout-fit fit-strict --layout-spacing compact --sppm-label-density compact \
   --render-to riverside-intake.svg
+flo render riverside-intake.flo --diagram swimlane --theme print --orientation tb \
+  --layout-width 7.5in --layout-height 10in --layout-fit fit-strict \
+  --typography-scale 0.75 --render-to riverside-intake-swimlane.svg
 flo export riverside-intake.flo -o riverside-intake.json
 ```
 
