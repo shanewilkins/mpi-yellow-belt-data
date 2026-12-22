@@ -2,7 +2,7 @@
 
 This repository owns Riverside's simulation, evidence definitions, documentation, investigation starters, and FLO model.
 The book and the student checkout use the same course revision.
-The `book-2026-12-22` snapshot includes the weekly CSV and uses the existing preview archives.
+The `book-2026-12-22.1` snapshot includes the weekly CSV and uses the existing preview archives.
 It supports the verified Riverside workflow; it is not a claim that the entire Yellow Belt curriculum is ready for teaching.
 
 ## Student workspace
@@ -10,7 +10,7 @@ It supports the verified Riverside workflow; it is not a claim that the entire Y
 Clone the preview tag and prepare its locked environment:
 
 ```console
-git clone --branch book-2026-12-22 https://github.com/shanewilkins/mpi-yellow-belt-data.git
+git clone --branch book-2026-12-22.1 https://github.com/shanewilkins/mpi-yellow-belt-data.git
 cd mpi-yellow-belt-data
 uv sync --locked --extra learner --no-dev
 ```
